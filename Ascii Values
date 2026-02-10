@@ -1,0 +1,61 @@
+Code:
+import java.util.Scanner;
+
+public class AsciiValues {
+    public static void main(String[] args) {
+        System.out.println("a: " + (int)'a');
+        System.out.println("b: " + (int)'b');
+        System.out.println("c: " + (int)'c');
+        System.out.println("d: " + (int)'d');
+        System.out.println("e: " + (int)'e');
+        System.out.println("f: " + (int)'f');
+        System.out.println("g: " + (int)'g');
+        System.out.println("h: " + (int)'h');
+        System.out.println("i: " + (int)'i');
+        System.out.println("j: " + (int)'j');
+        System.out.println("k: " + (int)'k');
+        System.out.println("l: " + (int)'l');
+        System.out.println("m: " + (int)'m');
+        System.out.println("n: " + (int)'n');
+        System.out.println("o: " + (int)'o');
+        System.out.println("p: " + (int)'p');
+        System.out.println("q: " + (int)'q');
+        System.out.println("r: " + (int)'r');
+        System.out.println("s: " + (int)'s');
+        System.out.println("t: " + (int)'t');
+        System.out.println("u: " + (int)'u');
+        System.out.println("v: " + (int)'v');
+        System.out.println("w: " + (int)'w');
+        System.out.println("x: " + (int)'x');
+        System.out.println("y: " + (int)'y');
+        System.out.println("z: " + (int)'z');
+    }
+}
+
+Output:
+a: 97
+b: 98 
+c: 99 
+d: 100
+e: 101
+f: 102
+g: 103
+h: 104
+i: 105
+j: 106
+k: 107
+l: 108
+m: 109
+n: 110
+o: 111
+p: 112
+q: 113
+r: 114
+s: 115
+t: 116
+u: 117
+v: 118
+w: 119
+x: 120
+y: 121
+z: 122
